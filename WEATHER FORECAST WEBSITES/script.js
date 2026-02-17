@@ -4,7 +4,7 @@ const locationButton = document.querySelector(".location-btn");
 const currentWeatherDiv = document.querySelector(".current-weather");
 const weatherCardsDiv = document.querySelector(".weather-cards");
 
-const API_KEY = "38566fd98d1547d5494a3dc75d8e6537"; 
+const API_KEY = "your api key"; 
 
 const createWeatherCard = (cityName, weatherItem, index) => {
     if(index === 0) { 
@@ -97,4 +97,5 @@ const getUserCoordinates = () => {
 
 locationButton.addEventListener("click", getUserCoordinates);
 searchButton.addEventListener("click", getCityCoordinates);
+
 cityInput.addEventListener("keyup", e => e.key === "Enter" && getCityCoordinates());
